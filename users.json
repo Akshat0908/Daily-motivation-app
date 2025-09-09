@@ -1,0 +1,34 @@
+[
+  {
+    "email": "aakshat846@gmail.con",
+    "subject": "HELLO",
+    "reminderTime": "16:00",
+    "timezone": "Asia/Calcutta",
+    "createdAt": "2025-09-09T09:37:53.894Z",
+    "updatedAt": "2025-09-09T09:37:53.894Z"
+  },
+  {
+    "email": "aakshat846@gmail.com",
+    "subject": "Coders",
+    "reminderTime": "16:40",
+    "timezone": "Asia/Calcutta",
+    "createdAt": "2025-09-09T09:55:38.139Z",
+    "updatedAt": "2025-09-09T11:08:26.749Z"
+  },
+  {
+    "email": "siddharthjaiswalvns123@gmail.com",
+    "subject": "Gym diet",
+    "reminderTime": "16:00",
+    "timezone": "Asia/Calcutta",
+    "createdAt": "2025-09-09T10:43:22.716Z",
+    "updatedAt": "2025-09-09T10:43:22.716Z"
+  },
+  {
+    "email": "sumanofficial1413@gmail.com",
+    "subject": "I love you Nepali",
+    "reminderTime": "16:50",
+    "timezone": "Asia/Calcutta",
+    "createdAt": "2025-09-09T11:11:12.435Z",
+    "updatedAt": "2025-09-09T11:16:38.116Z"
+  }
+]

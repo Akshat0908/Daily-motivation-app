@@ -1,0 +1,23 @@
+[
+  {
+    "email": "aakshat846@gmail.con",
+    "subject": "HELLO",
+    "quote": "",
+    "status": "failed",
+    "timestamp": "2025-09-09T09:41:31.905Z"
+  },
+  {
+    "email": "aakshat846@gmail.com",
+    "subject": "Coders",
+    "quote": "Code your dreams, build your future. Every line brings you closer to success.",
+    "status": "success",
+    "timestamp": "2025-09-09T11:10:06.356Z"
+  },
+  {
+    "email": "sumanofficial1413@gmail.com",
+    "subject": "I love you Nepali",
+    "quote": "Nepali, your spirit lights up mountains and rivers; I love you, brave and beautiful!",
+    "status": "success",
+    "timestamp": "2025-09-09T11:20:09.087Z"
+  }
+]
